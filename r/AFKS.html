@@ -61,10 +61,11 @@
     .abar { grid-template-columns: 5.3em minmax(0, 1fr) 5.3em; font-size: 15px; gap: 7px; } .hd { font-size: 17px; } .note { font-size: 16px; }
     .ask { font-size: 14px; } .ask strong { font-size: 18px; }
   }
-  html[lang="en"] body { font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; word-break: normal; }
-  html[lang="en"] .abar { grid-template-columns: 7.8em minmax(0, 1fr) 7.8em; }
-  html[lang="en"] h1 { font-size: clamp(30px, 7vw, 50px); text-wrap: balance; }
-  @media (max-width: 560px) { html[lang="en"] .abar { grid-template-columns: 7.6em minmax(0, 1fr) 7.6em; font-size: 13px; gap: 6px; } }
+  html:not([lang="ko"]) body { font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; word-break: normal; }
+  html:not([lang="ko"]) .abar { grid-template-columns: 7.8em minmax(0, 1fr) 7.8em; }
+  html:not([lang="ko"], [lang="en"]) .abar { grid-template-columns: 8.9em minmax(0, 1fr) 8.9em; }
+  html:not([lang="ko"]) h1 { font-size: clamp(30px, 7vw, 50px); text-wrap: balance; }
+  @media (max-width: 560px) { html:not([lang="ko"]) .abar { grid-template-columns: 7.6em minmax(0, 1fr) 7.6em; font-size: 13px; gap: 6px; } html:not([lang="ko"], [lang="en"]) .abar { grid-template-columns: 8.9em minmax(0, 1fr) 8.9em; } }
 </style>
 </head>
 <body>
@@ -79,6 +80,6 @@
 </div></div>
 <p class="ask"><strong>당신은 어떤 세상지기일까요?</strong>16번 고르면 16가지 유형 중 내 유형이 나옵니다.</p></main>
 <footer><a class="play" href="../">나도 해 보기</a></footer>
-<script type="module" src="result.e563a66f.js"></script>
+<script type="module" src="result.be378a7f.js"></script>
 </body>
 </html>
